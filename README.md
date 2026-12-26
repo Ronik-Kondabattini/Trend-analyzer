@@ -1,4 +1,4 @@
-# 📈 TrendPulse — Trend Analyzer
+# TrendPulse — Trend Analyzer
 
 A Django app that analyzes any topic and instantly returns:
 
@@ -6,7 +6,7 @@ A Django app that analyzes any topic and instantly returns:
 - 🎥 YouTube suggestions
 - 💡 Content ideas
 
-### ✨ Core Features
+# Core Features
 - Topic analysis with trend score & metrics
 - YouTube video suggestions
 - Content idea generator
@@ -16,7 +16,7 @@ A Django app that analyzes any topic and instantly returns:
 
 ---
 
-## 🧱 Repository Structure
+# Repository Structure
 
 The repository is organized into distinct logical components for clear separation of concerns:
 
@@ -40,7 +40,7 @@ Trend-analyzer/
 
 ---
 
-## 🚀 Quick Start (Backend)
+# Quick Start (Backend)
 
 Follow these steps to run the Django backend locally:
 
@@ -72,7 +72,7 @@ python manage.py runserver
 
 ---
 
-## 🔗 Main Routes
+# Main Routes
 
 - `/dashboard/` → User Dashboard
 - `/api/analyze/` → Analyze topic
@@ -82,7 +82,7 @@ python manage.py runserver
 
 ---
 
-## 🛠️ Technology Stack
+# Technology Stack
 
 - **Backend**: Django, Python
 - **Database**: MySQL
@@ -90,7 +90,7 @@ python manage.py runserver
 
 ---
 
-## 📚 Documentation
+# Documentation
 
 Detailed documentation is available in the `docs/` directory:
 - [API Documentation](docs/API_DOCUMENTATION.md)
