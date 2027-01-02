@@ -4,7 +4,7 @@ A Django app that analyzes any topic and instantly returns:
 
 - 📊 Trend metrics
 - 🎥 YouTube suggestions
-- 💡 Content ideas
+- 💡 Content ideas 
 
 # Core Features
 - Topic analysis with trend score & metrics
